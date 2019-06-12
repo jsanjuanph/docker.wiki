@@ -1,4 +1,4 @@
-When cloning from a public repository in Bitbucket to a CentOS 6.10 based container, you will be prompted for a password, when you press enter, it will proceed with the clone.  This does not happen on a Debian 9 based container.
+When cloning from a public repository in Bitbucket to a CentOS 6.10 based container, you will be prompted for a password, when you press enter, it will proceed with the clone.  This does not happen on a Debian 9 based image.
 
 `[root@e79a588c4372 it-project]# /usr/bin/git clone https://jsanjuansg@bitbucket.org/jsanjuansg/it-project.git`
 `Initialized empty Git repository in /tmp/it-project/it-project/.git/`
